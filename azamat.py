@@ -11,8 +11,6 @@ class Azamat:
 
     # 1. Исправить добычу в рапорте после проверки значения
     def fix_oil(self,dict,well,date, new_oil_t: float):
-        print('Исправить добычу в рапорте после проверки значения')
-
         if new_oil_t < 0:
             print('Значение не подходит')
             return False
